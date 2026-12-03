@@ -1,3 +1,25 @@
+# Flourish Catering and Events Services
+
+Mobile-first business website for showcasing catering, baking, decoration and event services and supporting customer enquiries.
+
+## Stack
+
+Astro, TypeScript, CSS, Playwright and Vercel.
+
+## Development
+
+```sh
+npm ci
+npm run dev
+npm run validate
+npm run test:install
+npm run qa
+```
+
+Use a Node.js version supported by package.json. Review .env.example before configuring enquiries. Generated gallery imagery is illustrative. Full build, browser QA and live enquiry delivery are not independently verified by this documentation update.
+
+## Release history
+
 # Flourish — v1.4.2 typography stability
 
 This corrective release preserves the entire v1.4.1 website and TY-05 visual design. The typography regression test now uses independent attached DOM probes for each CSS token, with route, viewport, token name, expected and measured values in failure diagnostics. All existing H1, heading overflow, document width and landscape checks remain active; the original 0.1px tolerance is unchanged.
